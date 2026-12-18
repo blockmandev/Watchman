@@ -17,6 +17,7 @@
 <p align="center">
   <a href="https://github.com/incordai"><img src="https://img.shields.io/badge/GitHub-incordai-181717?logo=github&logoColor=white" alt="Incord on GitHub" /></a>
   <a href="https://x.com/incordai"><img src="https://img.shields.io/badge/X-@incordai-000000?logo=x&logoColor=white" alt="Incord on X" /></a>
+<a href="https://app.fossa.com/projects/git%2Bgithub.com%2Fblockmandev%2FWatchman?ref=badge_shield" alt="FOSSA Status"><img src="https://app.fossa.com/api/projects/git%2Bgithub.com%2Fblockmandev%2FWatchman.svg?type=shield"/></a>
   <a href="https://www.linkedin.com/company/incordai"><img src="https://img.shields.io/badge/LinkedIn-incordai-0A66C2?logo=linkedin&logoColor=white" alt="Incord on LinkedIn" /></a>
   <a href="https://www.youtube.com/@incordai"><img src="https://img.shields.io/badge/YouTube-@incordai-FF0000?logo=youtube&logoColor=white" alt="Incord on YouTube" /></a>
 </p>
@@ -56,6 +57,9 @@ Start with an idea. Research it, design the architecture, assemble a team of age
 Use your existing supported subscriptions or configure your own model APIs. Watchman does not sell tokens or charge per request for its local models. External providers and optional cloud services have their own costs and terms.
 
 > **Download Watchman (All-in-One Installer):** Get the latest desktop installer for **macOS**, **Windows**, and **Linux** (bundling Watchman, `Inmem`, `Inagent`, `Insi`, `Incode`, and the local sandbox with GPU & Web Push support) at **[incord.ai/download](https://incord.ai/download)** or **[GitHub Releases](https://github.com/incordai/Watchman/releases/latest)**, or open the Mobile Web App at **[watchman.incord.ai](https://watchman.incord.ai/)**. Report issues through [GitHub Issues](https://github.com/incordai/Watchman/issues).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fblockmandev%2FWatchman.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fblockmandev%2FWatchman?ref=badge_large)
 
 ## Watchman in action
 
